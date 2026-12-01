@@ -1,0 +1,12 @@
+{
+  "product": "AshtonModder",
+  "version": "1.5",
+  "archiveType": "SAFE_REFERENCE_ONLY",
+  "flashable": false,
+  "deviceActions": false,
+  "containsFirmware": false,
+  "containsInstallerScripts": false,
+  "targetDevice": "Samsung SCH-S738C",
+  "androidRange": "4.0.4 through 4.4",
+  "note": "Documentation archive only; not installable by stock recovery."
+}
