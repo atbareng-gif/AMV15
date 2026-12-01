@@ -1,0 +1,12 @@
+BACKUP CHECKLIST
+
+[ ] Copy photos, videos, downloads, and other personal files to a computer or
+    another trusted location.
+[ ] Sync contacts and calendar data, then verify the sync completed.
+[ ] Use each app's own export or backup feature for notes and other app data.
+[ ] Keep account recovery information somewhere private and accessible.
+[ ] Open a few copied files from the backup destination to confirm they work.
+[ ] Verify the exact device model is SCH-S738C before following any device guide.
+[ ] Keep the phone charged and stop if instructions or prompts do not match.
+
+This checklist does not back up the phone automatically.
